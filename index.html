@@ -256,7 +256,7 @@ h1 {
 <div class="wrap">
   <header>
     <h1>세계 치과 뉴스</h1>
-    <div class="updated" id="updatedAt">마지막 업데이트 2026-12-31 (10:02)</div>
+    <div class="updated" id="updatedAt">마지막 업데이트 2026-12-31 (14:15)</div>
   </header>
 
   <div class="controls">
@@ -288,6 +288,76 @@ const CATEGORIES = [
 ];
 
 const NEWS = [
+  {
+    id: "n20261229-dentimax-voice",
+    date: "2026-12-29",
+    region: "미국",
+    category: "ai",
+    source: "Dentistry Today",
+    title: "클라우드 차트 'DentiMax Flow', 음성 치주 차팅 전 패키지 기본 탑재",
+    summary: "치과위생사가 시작 버튼 한 번만 누르면 검사 내내 치주 측정 데이터만 골라 자동 기록합니다. 자연어 AI 채팅으로 당일 미예약 치료나 보험 코드도 바로 물어볼 수 있습니다.",
+    url: "https://www.dentistrytoday.com/dentimax-flow-software-now-includes-voice-perio-charting/"
+  },
+  {
+    id: "n20261228-srp001-trial",
+    date: "2026-12-28",
+    region: "미국",
+    category: "bio",
+    source: "Dentistry Today",
+    title: "사랑니 발치 통증용 비마약성·비NSAID 진통제 'SRP-001' 임상 2상 개시",
+    summary: "매복 사랑니 2개 이상 발치 후 급성 통증 성인 130명을 대상으로 단회 경구 투여 효능과 안전성을 평가하는 이중맹검 임상이 시작됐습니다. 주요 결과는 2027년 2분기 초 예상됩니다.",
+    url: "https://www.dentistrytoday.com/south-rampart-pharma-begins-trial-for-non-opioid-dental-pain-treatment/"
+  },
+  {
+    id: "n20261228-toregem-regrowth",
+    date: "2026-12-28",
+    region: "일본·영국",
+    category: "bio",
+    source: "Dentistry",
+    title: "일본 치아 재생 항체 'TRG035' 임상 환자 모집 개시… 영국 법랑질 재생도 진전",
+    summary: "선천성 무치증 대상 항체 치료제 TRG035 임상이 12월 환자 모집에 돌입했습니다. 영국 킹스칼리지 런던의 케라틴 기반 법랑질 재생 상용화 투자와 2006년 이후 최대 NHS 치과 계약 개편도 함께 조명됐습니다.",
+    url: "https://dentistry.co.uk/2026/12/28/dentistry-in-2026-every-story-that-shaped-the-profession/"
+  },
+  {
+    id: "n20261221-efp-gingivitis",
+    date: "2026-12-21",
+    region: "유럽",
+    category: "clinical",
+    source: "유럽치주학회(EFP)",
+    title: "유럽치주학회, 첫 치은염 S3 임상진료지침 발표 — '지원받는 자가관리' 최우선",
+    summary: "전문가 스케일링에 맞춤형 구강위생 교육·전동칫솔·주석불화물 치약·치간 세정을 결합하도록 권고했습니다. 구강청결제는 일상 사용을 권장하지 않고 일부 경우 단기 사용만 고려하도록 했습니다.",
+    url: "https://www.efp.org/press-media/new-efp-guideline-on-gingivitis-puts-supported-self-care-first/"
+  },
+  {
+    id: "n20261218-bnf-endocarditis",
+    date: "2026-12-18",
+    region: "영국",
+    category: "clinical",
+    source: "British Dental Journal",
+    title: "영국 BNF, 18년 만에 심내막염 고위험군 치과 시술 전 항생제 예방 권고 복원",
+    summary: "2008년 삭제했던 처방 안내를 다시 도입해, 고위험군 발치·구강외과 시술 시 경구 아목시실린 등의 항생제 예방을 권고하고 치은·치근단 조작 시술 시에도 고려하도록 명시했습니다.",
+    url: "https://www.nature.com/articles/s41415-026-0477-y"
+  },
+  {
+    id: "n20261217-fda-image-analyzer",
+    date: "2026-12-17",
+    region: "미국",
+    category: "industry",
+    source: "미 연방관보(FDA)",
+    title: "FDA, 가정용 구강 이미지 분석 AI 기기 2등급(Class II) 최종 분류 발효",
+    summary: "광학 카메라 기반 처방용 가정 구강 이미지 분석 소프트웨어를 21 CFR 872.1770(특별관리)으로 확정했습니다. 510(k) 시판 전 신고와 독립 진단 금지 경고가 필수입니다.",
+    url: "https://www.federalregister.gov/documents/2026/12/17/2026-25628/medical-devices-dental-devices-classification-of-the-dental-image-analyzer"
+  },
+  {
+    id: "n20261215-dexis-fda-ai",
+    date: "2026-12-15",
+    region: "미국",
+    category: "ai",
+    source: "DEXIS",
+    title: "DEXIS 'DTX Studio' 파노라마 AI 분석 기능, 미국 FDA 510(k) 허가 획득",
+    summary: "파노라마 영상의 해부학적 분할, 치아 번호 자동 식별, 하치조신경·기존 보철물 탐지를 지원하며 CBCT 기반 2D 파노라마 생성 분석도 포함해 2027년 초 업데이트로 제공될 예정입니다.",
+    url: "https://dexis.com/en-us/press-release/dexis-receives-fda-510k-clearance-for-expanded-ai-capability-in-dtx-studio"
+  },
   {
     id: "n20261230-mohw-implant-resin",
     date: "2026-12-30",
